@@ -1,6 +1,6 @@
 # Employment Management System || SWAGATA ROY ||
 
-A console-based (command line) application, written in beginner-level Python 3, that lets an administrator manage employees, salaries, departments and attendance. All data is stored permanently in JSON files.
+A console-based (command line) application, written in beginner-level Python 3, that lets an administrator manage employees, salaries, departments and attendance. All data is stored permanently in JSON files..
 
 This is a BCA college project. It uses only Python's built-in modules (`json`, `os`, `datetime`), so nothing needs to be installed.
 
