@@ -13,6 +13,7 @@ This is a BCA college project. It uses only Python's built-in modules (`json`, `
 
 ## Features
 
+
 1. **Add Employee** - automatic unique ID (EMP001, EMP002, ...), input validation, no empty mandatory fields.
 2. **View Employee Records** - summary table, full details of everyone, or one employee.
 3. **Update Employee Details** - press Enter to keep an old value; the Employee ID never changes.
@@ -22,6 +23,7 @@ This is a BCA college project. It uses only Python's built-in modules (`json`, `
 7. **Department Management** - add, view, search, rename, delete (only when no employee is assigned). Duplicates are blocked.
 8. **Attendance Management** - mark Present / Absent / Leave for today, view by employee (with totals) or by date, no duplicate entries for the same day.
 9. **Exit** - closes the program safely.
+
 
 ## Technologies Used
 
